@@ -2,7 +2,7 @@ import java.util.*;
 public class incomtaxcalculator {
     public static void main(String args[]){
         // Welcome message for the user
-        System.out.println("INCOME TAX CALCULATOR \n PLEASE ENTER YOU INCOME");
+        System.out.println("INCOME TAX CALCULATOR \n PLEASE ENTER YOU INCOME : ");
 
         Scanner scn = new Scanner(System.in);  // Scanner object created to take input from user
         int income = scn.nextInt(); // Taking income input from the user
@@ -35,16 +35,16 @@ public class incomtaxcalculator {
          // Case 5: 20% tax for income between 12,00,001 and 15,00,000
                     else if (income>=1200000 && income<=1500000){
                         int af4 = (int) (income * 0.20);
-                        System.out.println(" your actual income 20% : " + income);
+                        System.out.println(" your actual income : " + income);
                         System.out.println(" your tax amount on your income : " + af4);
                         System.out.println(" after tax amount : " + (income-af4));
         }
          // Case 6: 30% tax for income above 15,00,000
                         else if (income>=1500000){
                             int af5 = (int) (income * 0.30);
-                            System.out.println(" your actual income 30% : " + income);
-                            System.out.println(" your tax amount on your income : " + af5);
-                            System.out.println(" after tax amount : " + (income-af5));
+                            System.out.println(" your actual income : " + income);
+                            System.out.println(" your tax amount on your income : " + af5 + "out of " + income);
+                            System.out.println(" after tax final amount : " + (income-af5));
             }
          }
     
