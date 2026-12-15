@@ -1,12 +1,12 @@
-💰 Income Tax Calculator (Java)
+ Income Tax Calculator in java
 
-This is a simple **Income Tax Calculator** written in Java. It allows users to input their annual income and calculates the tax based on predefined slabs,
-then displays the total tax and net income after deductions.
+A simple "Income Tax Calculator" written in Java. It allows users to input their annual income and calculates the tax based on predefined slabs given by government of india(only works for indians for now),
+then it displays the total tax and net income after deductions.
 
-📌 Features
+some Features :
 
-- Takes input from the user via `Scanner`
-- Applies multiple income tax slabs:
+- Takes input from the user via Scanner
+- Applies multiple income tax slabs which is given by government of india :
   - 🟢 **0%** for income ≤ ₹3,00,000
   - 🟡 **5%** for ₹3,00,001 – ₹6,00,000
   - 🟠 **10%** for ₹6,00,001 – ₹9,00,000
@@ -20,7 +20,7 @@ then displays the total tax and net income after deductions.
 
 ## 🛠️ How It Works
 
-1. The program prompts the user to enter their income.
+1. the user need to put their income.
 2. It then checks which slab the income falls under.
 3. Based on that, it calculates tax and subtracts it from the original income.
-4. Results are displayed on the screen in a readable format.
+4. Results are displayed on the screen.
